@@ -16,11 +16,18 @@
       },
       "permissions": [
         "android.permission.RECORD_AUDIO",
-        "android.permission.POST_NOTIFICATIONS"
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
       ]
     },
     "ios": {
-      "bundleIdentifier": "com.nemo.app"
+      "bundleIdentifier": "com.nemo.app",
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Allow Nemo to convert your voice answers to text.",
+        "NSMicrophoneUsageDescription": "Allow Nemo to use your microphone for voice onboarding."
+      }
     },
     "plugins": [
       "expo-secure-store",
@@ -56,6 +63,12 @@
           "backgroundColor": "#FFF7EF"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e7daf05b-57f9-4ee3-a82b-2877bed528de"
+      }
+    },
+    "owner": "sahilcreated"
   }
 }
